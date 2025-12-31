@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Zoom on Hover</title>
+    <style>
+        img {
+            width: 300px;
+            transition: transform 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Hover to Zoom Image</h2>
+
+    <img 
+        src="image2026.png"
+        id="zoomImg"
+        onmouseover="zoomIn()"
+        onmouseout="zoomOut()"
+    >
+
+    <script src="script.js"></script>
+</body>
+</html>
